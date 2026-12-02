@@ -1,10 +1,12 @@
-# OpenNotebookAgent
+# Open Notebook
+
+A Biorouter extension for open-notebook.
 
 Retired. This extension no longer calls an open-notebook server and only reports that it is retired. Remove it.
 
 Current version: **0.2.0**
 
-> **Retired.** OpenNotebookAgent was retired on 2026-11-22 and no longer calls any service. Why: Biorouter's built-in Knowledge extension now holds notes and sources. Use instead: Use the built-in Knowledge extension.
+> **Retired.** Open Notebook was retired on 2026-11-22 and no longer calls any service. Why: Biorouter's built-in Knowledge extension now holds notes and sources. Use instead: Use the built-in Knowledge extension.
 
 This is the final release of a retired Biorouter extension. It replaces every
 earlier tool with one, `opennotebook_status`, which shows the notice above. It holds no
@@ -13,7 +15,7 @@ Biorouter once you no longer need the notice.
 
 ## Tools
 
-- `opennotebook_status`: shows why OpenNotebookAgent was retired and what to use instead. It calls no service.
+- `opennotebook_status`: shows why Open Notebook was retired and what to use instead. It calls no service.
 
 ## Bundled skills
 
